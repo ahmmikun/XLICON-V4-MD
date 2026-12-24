@@ -28,7 +28,7 @@
     "cookie": "^0.7.2",
     "express": "*",
     "filesize": "^10.0.7",
-    "file-type": "^16.5.3",
+    "file-type": "^21.3.2",
     "fluent-ffmpeg": "^2.1.2",
     "fluent-ffmpeg-7": "^2.1.5",
     "fs-extra": "^11.1.0",
